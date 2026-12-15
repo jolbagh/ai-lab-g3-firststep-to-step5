@@ -1,0 +1,8 @@
+
+name: ailab
+dependencies:
+  - python
+  - numpy
+  - matplotlib
+  - jupyter
+  
