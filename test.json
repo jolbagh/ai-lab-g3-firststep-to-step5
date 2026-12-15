@@ -1,0 +1,36 @@
+
+{
+  "description": "Test cases for the Tic-Tac-Toe environment",
+  "test_cases": [
+    {
+      "name": "Empty board",
+      "board": [" ", " ", " ", " ", " ", " ", " ", " ", " "],
+      "expected_winner": null,
+      "expected_result": "Ongoing"
+    },
+    {
+      "name": "Player X wins in a row",
+      "board": ["X", "X", "X", "O", "O", " ", " ", " ", " "],
+      "expected_winner": "X",
+      "expected_result": "X wins"
+    },
+    {
+      "name": "Player O wins in a column",
+      "board": ["O", "X", "X", "O", "X", " ", "O", " ", " "],
+      "expected_winner": "O",
+      "expected_result": "O wins"
+    },
+    {
+      "name": "Player X wins diagonally",
+      "board": ["X", "O", "O", " ", "X", " ", " ", " ", "X"],
+      "expected_winner": "X",
+      "expected_result": "X wins"
+    },
+    {
+      "name": "Draw game",
+      "board": ["X", "O", "X", "X", "O", "O", "O", "X", "X"],
+      "expected_winner": null,
+      "expected_result": "Draw"
+    }
+  ]
+}
